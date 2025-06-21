@@ -65,6 +65,7 @@ Or copy contents from static.yml on this project.
 It works beautifully - if you customize the pages.👍😉
 
 Now it looks like this:
-![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp))
+(![Responsive after customize my own style 😉](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp))
 
-![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp))
+(![Finished Blazor Web Assembly with loading items from json files](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp))
+It still has its flaws, but for me it's a huge step forward.😉👌😁
