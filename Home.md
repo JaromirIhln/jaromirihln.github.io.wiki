@@ -45,7 +45,7 @@ Now a folder .github, workflows will be created and inside there will be static.
  ```
  <base href="/" />  - # this is okay
 ```
-![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/blazor.webp))
+![Basic app with samples - first deployment and great joy😁](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/blazor.webp))
 I hope I didn't forget anything.😉
 # Reload page fix
 Create on wwwroot file named 404.html. It is for copying index.html to the 404.html page - you will be returned to the page you are on - otherwise the status code is 404 page not found.
@@ -65,7 +65,7 @@ Or copy contents from static.yml on this project.
 It works beautifully - if you customize the pages.👍😉
 
 Now it looks like this:
-(![Responsive after customize my own style 😉](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp))
+![Responsive after customize my own style 😉](![Responsive after customize my own style 😉](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp))
 
-(![Finished Blazor Web Assembly with loading items from json files](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp))
+[Finished Blazor Web Assembly with loading items from json files.](![Finished Blazor Web Assembly with loading items from json files.](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp))
 It still has its flaws, but for me it's a huge step forward.😉👌😁
