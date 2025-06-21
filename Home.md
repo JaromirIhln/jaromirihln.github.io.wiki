@@ -45,6 +45,7 @@ Now a folder .github, workflows will be created and inside there will be static.
  ```
  <base href="/" />  - # this is okay
 ```
+![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/blazor.webp))
 I hope I didn't forget anything.😉
 # Reload page fix
 Create on wwwroot file named 404.html. It is for copying index.html to the 404.html page - you will be returned to the page you are on - otherwise the status code is 404 page not found.
@@ -64,3 +65,6 @@ Or copy contents from static.yml on this project.
 It works beautifully - if you customize the pages.👍😉
 
 Now it looks like this:
+![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp))
+
+![Basic app with samples](![Blazor Web Assembly](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp))
