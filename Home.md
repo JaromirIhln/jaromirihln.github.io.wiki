@@ -68,6 +68,6 @@ It works beautifully - if you customize the pages.👍😉
 Now it looks like this:
 Responsive after customize my own style 😉![Responsive after customize my own style 😉](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aresp.webp)
 
-Finished Blazor Web Assembly with loading items from json files.![Finished Blazor Web Assembly with loading items from json files.](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/aupdate.webp)
+Finished Blazor Web Assembly with loading items from json files.![Finished Blazor Web Assembly with loading items from json files.](https://github.com/jaromirihln/jaromirihln.github.io/raw/main/BlazorWasm/wwwroot/images/b0.webp)
 It still has its flaws, but for me it's a huge step forward.😉👌😁
 [![Deploy Blazor WASM to GitHub Pages](https://github.com/JaromirIhln/jaromirihln.github.io/actions/workflows/static.yml/badge.svg)](https://github.com/JaromirIhln/jaromirihln.github.io/actions/workflows/static.yml)
